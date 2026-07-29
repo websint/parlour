@@ -1,0 +1,395 @@
+/* =====================================================
+   PRITI BEAUTY STUDIO
+   FLOATING BUTTONS
+   File : floating.css
+===================================================== */
+
+/* ===========================
+   Floating Container
+=========================== */
+
+.floating-buttons{
+
+    position:fixed;
+
+    right:24px;
+
+    bottom:24px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:14px;
+
+    z-index:9999;
+
+}
+
+/* ===========================
+   Floating Button
+=========================== */
+
+.floating-btn{
+
+    width:58px;
+
+    height:58px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    border:none;
+
+    border-radius:50%;
+
+    text-decoration:none;
+
+    cursor:pointer;
+
+    color:#ffffff;
+
+    font-size:22px;
+
+    transition:all .35s ease;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.18);
+
+}
+
+/* ===========================
+   Individual Colors
+=========================== */
+
+.floating-btn.whatsapp{
+
+    background:#25D366;
+
+}
+
+.floating-btn.call{
+
+    background:var(--primary);
+
+}
+
+.floating-btn.instagram{
+
+    background:linear-gradient(
+        135deg,
+        #f58529,
+        #dd2a7b,
+        #8134af,
+        #515bd4
+    );
+
+}
+
+.floating-btn.top{
+
+    background:#111827;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateY(15px);
+
+}
+
+/* Show Scroll Button */
+
+.floating-btn.top.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+
+}
+
+/* ===========================
+   Hover Effect
+=========================== */
+
+.floating-btn:hover{
+
+    transform:translateY(-6px) scale(1.08);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.25);
+
+}
+/* ===========================
+   Tooltip
+=========================== */
+
+.tooltip{
+
+    position:absolute;
+
+    right:72px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    background:#111827;
+
+    color:#ffffff;
+
+    padding:8px 14px;
+
+    border-radius:8px;
+
+    font-size:14px;
+
+    font-weight:500;
+
+    white-space:nowrap;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:all .3s ease;
+
+    pointer-events:none;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.18);
+
+}
+
+/* Tooltip Arrow */
+
+.tooltip::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:50%;
+
+    right:-6px;
+
+    transform:translateY(-50%);
+
+    border-width:6px;
+
+    border-style:solid;
+
+    border-color:
+        transparent
+        transparent
+        transparent
+        #111827;
+
+}
+
+/* ===========================
+   Tooltip Hover
+=========================== */
+
+.floating-btn:hover .tooltip{
+
+    opacity:1;
+
+    visibility:visible;
+
+    right:78px;
+
+}
+
+/* ===========================
+   Icon Animation
+=========================== */
+
+.floating-btn i{
+
+    transition:transform .35s ease;
+
+}
+
+.floating-btn:hover i{
+
+    transform:scale(1.15) rotate(8deg);
+
+}
+
+/* ===========================
+   Active State
+=========================== */
+
+.floating-btn:active{
+
+    transform:scale(.95);
+
+}
+
+/* ===========================
+   Glass Effect
+=========================== */
+
+.floating-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:50%;
+
+    background:
+
+        linear-gradient(
+
+            rgba(255,255,255,.18),
+
+            transparent
+
+        );
+
+    opacity:.8;
+
+    pointer-events:none;
+
+}
+
+/* ===========================
+   Smooth Rendering
+=========================== */
+
+.floating-btn,
+
+.tooltip{
+
+    transition:
+
+        transform .35s ease,
+
+        opacity .3s ease,
+
+        visibility .3s ease,
+
+        box-shadow .35s ease;
+
+}
+/* ===========================
+   Laptop
+=========================== */
+
+@media (max-width:1200px){
+
+    .floating-buttons{
+
+        right:20px;
+
+        bottom:20px;
+
+    }
+
+}
+
+/* ===========================
+   Tablet
+=========================== */
+
+@media (max-width:992px){
+
+    .floating-btn{
+
+        width:54px;
+
+        height:54px;
+
+        font-size:20px;
+
+    }
+
+}
+
+/* ===========================
+   Mobile
+=========================== */
+
+@media (max-width:768px){
+
+    .floating-buttons{
+
+        right:16px;
+
+        bottom:16px;
+
+        gap:12px;
+
+    }
+
+    .floating-btn{
+
+        width:52px;
+
+        height:52px;
+
+        font-size:19px;
+
+    }
+
+    .tooltip{
+
+        display:none;
+
+    }
+
+}
+
+/* ===========================
+   Small Mobile
+=========================== */
+
+@media (max-width:480px){
+
+    .floating-btn{
+
+        width:48px;
+
+        height:48px;
+
+        font-size:18px;
+
+    }
+
+}
+
+/* ===========================
+   Accessibility
+=========================== */
+
+.floating-btn:focus-visible{
+
+    outline:3px solid var(--accent);
+
+    outline-offset:4px;
+
+}
+
+/* ===========================
+   Performance
+=========================== */
+
+.floating-btn{
+
+    will-change:transform;
+
+    contain:layout paint;
+
+    backface-visibility:hidden;
+
+    -webkit-tap-highlight-color:transparent;
+
+}

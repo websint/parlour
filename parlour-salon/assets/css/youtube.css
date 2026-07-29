@@ -1,0 +1,450 @@
+/* =====================================================
+   PRITI BEAUTY STUDIO
+   YOUTUBE
+   File : youtube.css
+===================================================== */
+
+/* ===========================
+   SECTION
+=========================== */
+
+.youtube {
+  position: relative;
+
+  overflow: hidden;
+
+  background: linear-gradient(180deg, #ffffff 0%, #fdfdfd 100%);
+}
+
+/* ===========================
+   Channel Card
+=========================== */
+
+.youtube-channel {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 30px;
+
+  margin-bottom: 50px;
+
+  padding: 28px;
+
+  background: #ffffff;
+
+  border-radius: 20px;
+
+  box-shadow: var(--shadow-md);
+}
+
+.channel-left {
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+}
+
+.channel-left i {
+  width: 75px;
+
+  height: 75px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  border-radius: 50%;
+
+  background: #ff0000;
+
+  color: #ffffff;
+
+  font-size: 34px;
+}
+
+.channel-left h3 {
+  margin-bottom: 8px;
+
+  color: var(--text);
+}
+
+.channel-left p {
+  color: var(--text-light);
+}
+
+/* ===========================
+   Subscribe Button
+=========================== */
+
+.subscribe-btn {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 14px 30px;
+
+  background: #ff0000;
+
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  border-radius: 12px;
+
+  transition: 0.35s;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.subscribe-btn:hover {
+  transform: translateY(-4px);
+
+  box-shadow: var(--shadow-lg);
+}
+
+/* ===========================
+   Shorts Grid
+=========================== */
+
+.youtube-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 30px;
+}
+
+/* ===========================
+   Shorts Card
+=========================== */
+
+.youtube-card {
+  background: #ffffff;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  box-shadow: var(--shadow-sm);
+
+  transition: 0.35s;
+}
+
+.youtube-card:hover {
+  transform: translateY(-10px);
+
+  box-shadow: var(--shadow-lg);
+}
+
+.youtube-link {
+  display: block;
+
+  color: inherit;
+
+  text-decoration: none;
+}
+/* ===========================
+   Shorts Image
+=========================== */
+
+.youtube-image {
+  position: relative;
+
+  overflow: hidden;
+}
+
+.youtube-image img {
+  width: 100%;
+
+  height: 360px;
+
+  object-fit: cover;
+
+  display: block;
+
+  transition: transform 0.5s ease;
+}
+
+.youtube-card:hover .youtube-image img {
+  transform: scale(1.08);
+}
+
+/* ===========================
+   Play Overlay
+=========================== */
+
+.youtube-play {
+  position: absolute;
+
+  inset: 0;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: rgba(0, 0, 0, 0.35);
+
+  opacity: 0;
+
+  transition: 0.35s;
+}
+
+.youtube-card:hover .youtube-play {
+  opacity: 1;
+}
+
+.youtube-play i {
+  width: 75px;
+
+  height: 75px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  border-radius: 50%;
+
+  background: #ffffff;
+
+  color: #ff0000;
+
+  font-size: 28px;
+
+  transform: scale(0.8);
+
+  transition: 0.35s;
+}
+
+.youtube-card:hover .youtube-play i {
+  transform: scale(1);
+}
+
+/* ===========================
+   Content
+=========================== */
+
+.youtube-content {
+  padding: 22px;
+}
+
+.youtube-content h3 {
+  margin: 0;
+
+  font-size: 20px;
+
+  line-height: 1.5;
+
+  color: var(--text);
+
+  transition: 0.3s;
+}
+
+.youtube-card:hover .youtube-content h3 {
+  color: #ff0000;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+.youtube-footer {
+  margin-top: 50px;
+
+  display: flex;
+
+  justify-content: center;
+}
+
+.youtube-footer .btn-primary {
+  min-width: 240px;
+}
+
+/* ===========================
+   Premium Glow
+=========================== */
+
+.youtube-card::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  pointer-events: none;
+
+  border-radius: 20px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 0, 0, 0.1),
+    rgba(255, 255, 255, 0)
+  );
+
+  opacity: 0;
+
+  transition: 0.35s;
+}
+
+.youtube-card:hover::before {
+  opacity: 1;
+}
+
+/* ===========================
+   Animation
+=========================== */
+
+.youtube-card {
+  position: relative;
+
+  animation: youtubeFade 0.7s ease both;
+}
+
+@keyframes youtubeFade {
+  from {
+    opacity: 0;
+
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+/* ===========================
+   Desktop
+=========================== */
+
+@media (max-width: 1200px) {
+  .youtube-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===========================
+   Tablet
+=========================== */
+
+@media (max-width: 992px) {
+  .youtube-channel {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+  .subscribe-btn {
+    width: 100%;
+  }
+}
+
+/* ===========================
+   Mobile
+=========================== */
+
+@media (max-width: 768px) {
+  .youtube {
+    padding: 70px 0;
+  }
+
+  .youtube-grid {
+    grid-template-columns: 1fr;
+
+    gap: 22px;
+  }
+
+  .youtube-image img {
+    height: 300px;
+  }
+
+  .channel-left {
+    gap: 16px;
+  }
+
+  .channel-left i {
+    width: 65px;
+
+    height: 65px;
+
+    font-size: 30px;
+  }
+}
+
+/* ===========================
+   Small Mobile
+=========================== */
+
+@media (max-width: 480px) {
+  .youtube-channel {
+    padding: 20px;
+  }
+
+  .youtube-content {
+    padding: 18px;
+  }
+
+  .youtube-content h3 {
+    font-size: 18px;
+  }
+
+  .youtube-image img {
+    height: 260px;
+  }
+
+  .youtube-footer .btn-primary {
+    width: 100%;
+  }
+}
+
+/* ===========================
+   Accessibility
+=========================== */
+
+.subscribe-btn:focus-visible,
+.youtube-link:focus-visible {
+  outline: 3px solid #ff0000;
+
+  outline-offset: 4px;
+
+  border-radius: 12px;
+}
+
+/* ===========================
+   Performance
+=========================== */
+
+.youtube-card {
+  will-change: transform;
+
+  contain: layout paint;
+
+  backface-visibility: hidden;
+}
+
+.youtube-image img {
+  image-rendering: auto;
+}
+
+body.dark .youtube-channel {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px #334155;
+}
+
+body.dark .youtube-card {
+  background: #1e293b;
+  box-shadow: inset 0 0 0 1px #334155;
+}

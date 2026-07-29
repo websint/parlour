@@ -1,0 +1,186 @@
+/* <!-- variables.css --> */
+/* =====================================================
+   PRITI BEAUTY STUDIO
+   Design System
+   File : variables.css
+===================================================== */
+
+:root {
+  /* ===========================
+       COLORS
+    ============================ */
+
+  --primary: #e91e63;
+  --primary-dark: #c2185b;
+  --primary-light: #f48fb1;
+
+  --secondary: #9c27b0;
+  --secondary-dark: #7b1fa2;
+  --secondary-light: #ce93d8;
+  --whatsapp: #25d366;
+
+  --gold: #f7d774;
+  --gold-light: #cbac3e;
+
+  --success: #25d366;
+  --danger: #f44336;
+  --warning: #ffc107;
+
+  --white: #ffffff;
+
+  --bg: #fff8e8;
+  --bg-light: #fffdf8;
+  --bg-dark: #f4ecd7;
+
+  --text: #333333;
+  --text-light: #666666;
+  --text-muted: #999999;
+
+  --border: #ececec;
+
+  /* ===========================
+       FONT
+    ============================ */
+
+  --font-primary: "Poppins", sans-serif;
+
+  /* ===========================
+       FONT SIZE
+    ============================ */
+
+  --fs-xs: 0.75rem;
+
+  --fs-sm: 0.875rem;
+
+  --fs-md: 1rem;
+
+  --fs-lg: 1.125rem;
+
+  --fs-xl: 1.3rem;
+
+  --fs-2xl: 1.6rem;
+
+  --fs-3xl: 2rem;
+
+  --fs-4xl: 2.7rem;
+
+  --fs-5xl: 3.5rem;
+
+  /* ===========================
+       FONT WEIGHT
+    ============================ */
+
+  --fw-light: 300;
+
+  --fw-normal: 400;
+
+  --fw-medium: 500;
+
+  --fw-semibold: 600;
+
+  --fw-bold: 700;
+
+  --fw-black: 800;
+
+  /* ===========================
+       SPACING
+    ============================ */
+
+  --space-5: 5px;
+
+  --space-10: 10px;
+
+  --space-15: 15px;
+
+  --space-20: 20px;
+
+  --space-25: 25px;
+
+  --space-30: 30px;
+
+  --space-40: 40px;
+
+  --space-50: 50px;
+
+  --space-60: 60px;
+
+  --space-80: 80px;
+
+  --space-100: 100px;
+
+  /* ===========================
+       BORDER RADIUS
+    ============================ */
+
+  --radius-xs: 5px;
+
+  --radius-sm: 8px;
+
+  --radius-md: 12px;
+
+  --radius-lg: 18px;
+
+  --radius-xl: 25px;
+
+  --radius-round: 50%;
+
+  --radius-pill: 999px;
+
+  /* ===========================
+       SHADOW
+    ============================ */
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+  --shadow-md: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+  --shadow-lg: 0 20px 45px rgba(0, 0, 0, 0.15);
+
+  --shadow-primary: 0 10px 30px rgba(233, 30, 99, 0.25);
+
+  /* ===========================
+       TRANSITION
+    ============================ */
+
+  --transition: 0.35s ease;
+
+  /* ===========================
+       Z INDEX
+    ============================ */
+
+  --z-loader: 99999;
+
+  --z-floating: 9999;
+
+  --z-navbar: 999;
+
+  --z-dropdown: 995;
+
+  --z-overlay: 990;
+
+  /* ===========================
+       CONTAINER
+    ============================ */
+
+  --container-width: 1320px;
+
+  /* ===========================
+       SECTION GAP
+    ============================ */
+
+  --section-padding: 5px;
+}
+
+body.dark {
+  --bg: #0f172a;
+
+  --bg-light: #1e293b;
+
+  --bg-dark: #111827;
+
+  --text: #f8fafc;
+
+  --text-light: #cbd5e1;
+
+  --border: #334155;
+}

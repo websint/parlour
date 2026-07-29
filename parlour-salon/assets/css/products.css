@@ -1,0 +1,596 @@
+/* =====================================================
+   PRITI BEAUTY STUDIO
+   PRODUCTS
+   File : products.css
+===================================================== */
+
+/* ===========================
+   SECTION
+=========================== */
+
+.products {
+  position: relative;
+
+  overflow: hidden;
+
+  background: linear-gradient(180deg, #ffffff 0%, #fff8ef 100%);
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+.products .section-heading {
+  text-align: center;
+
+  margin-bottom: 50px;
+}
+
+/* ===========================
+   Product Tabs
+=========================== */
+
+.product-tabs {
+  display: flex;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 15px;
+
+  margin-bottom: 50px;
+}
+
+.product-tab {
+  padding: 14px 24px;
+
+  border: 2px solid #eee;
+
+  background: #fff;
+
+  border-radius: 50px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  transition: 0.35s;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.product-tab:hover {
+  color: var(--primary);
+
+  border-color: var(--primary);
+
+  transform: translateY(-4px);
+}
+
+.product-tab.active {
+  background: var(--primary);
+
+  color: #fff;
+
+  border-color: var(--primary);
+}
+
+/* ===========================
+   Product Grid
+=========================== */
+
+.products-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 30px;
+}
+
+/* ===========================
+   Product Card
+=========================== */
+
+.product-card {
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 22px;
+
+  background: #fff;
+
+  transition: 0.4s;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.product-card:hover {
+  transform: translateY(-12px);
+
+  box-shadow: var(--shadow-lg);
+}
+
+/* ===========================
+   Product Image
+=========================== */
+
+.product-image {
+  position: relative;
+
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+
+  height: 260px;
+
+  object-fit: cover;
+
+  transition: 0.5s;
+}
+
+.product-card:hover img {
+  transform: scale(1.08);
+}
+
+/* ===========================
+   Badge
+=========================== */
+
+.product-badge {
+  position: absolute;
+
+  top: 15px;
+
+  left: 15px;
+
+  padding: 8px 14px;
+
+  background: var(--primary);
+
+  color: #fff;
+
+  border-radius: 50px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  box-shadow: var(--shadow-sm);
+}
+
+/* ===========================
+   Product Content
+=========================== */
+
+.product-content {
+  padding: 22px;
+}
+
+.product-content h3 {
+  font-size: 22px;
+
+  margin-bottom: 18px;
+
+  color: var(--text);
+}
+/* ===========================
+   Product Price
+=========================== */
+
+.product-price {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  margin-bottom: 24px;
+}
+
+.product-price .old-price {
+  color: #999;
+
+  text-decoration: line-through;
+
+  font-size: 17px;
+}
+
+.product-price .new-price {
+  color: var(--primary);
+
+  font-size: 26px;
+
+  font-weight: 700;
+}
+
+/* ===========================
+   Product Buttons
+=========================== */
+
+.product-actions {
+  display: flex;
+
+  gap: 14px;
+
+  margin-top: 20px;
+}
+
+.buy-btn {
+  flex: 1;
+
+  border: none;
+
+  border-radius: 12px;
+
+  padding: 14px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  color: #fff;
+
+  background: var(--primary);
+
+  transition: 0.35s;
+}
+
+.buy-btn:hover {
+  background: var(--primary-dark);
+
+  transform: translateY(-3px);
+}
+
+.product-whatsapp {
+  width: 56px;
+
+  height: 56px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background: #25d366;
+
+  color: #fff;
+
+  font-size: 22px;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+}
+
+.product-whatsapp:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 12px 30px rgba(37, 211, 102, 0.35);
+}
+
+/* ===========================
+   Hover Overlay
+=========================== */
+
+.product-image::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(
+    to top,
+
+    rgba(0, 0, 0, 0.35),
+    transparent
+  );
+
+  opacity: 0;
+
+  transition: 0.4s;
+}
+
+.product-card:hover .product-image::after {
+  opacity: 1;
+}
+
+/* ===========================
+   Premium Glow
+=========================== */
+
+.product-card::before {
+  content: "";
+
+  position: absolute;
+
+  inset: -2px;
+
+  border-radius: 24px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(233, 30, 99, 0.25),
+    rgba(255, 193, 7, 0.18),
+    rgba(255, 255, 255, 0)
+  );
+
+  opacity: 0;
+
+  transition: 0.45s;
+
+  z-index: -1;
+}
+
+.product-card:hover::before {
+  opacity: 1;
+}
+
+/* ===========================
+   Empty State
+=========================== */
+
+.empty-products {
+  grid-column: 1/-1;
+
+  padding: 80px 30px;
+
+  background: #fff;
+
+  text-align: center;
+
+  border-radius: 20px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.empty-products h2 {
+  color: var(--text-light);
+}
+
+/* ===========================
+   Animation
+=========================== */
+
+.product-card {
+  animation: productFade 0.8s ease;
+}
+
+@keyframes productFade {
+  from {
+    opacity: 0;
+
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+/* ===========================
+   Ripple Effect
+=========================== */
+
+.buy-btn,
+.product-whatsapp {
+  position: relative;
+
+  overflow: hidden;
+}
+
+.buy-btn::before,
+.product-whatsapp::before {
+  content: "";
+
+  position: absolute;
+
+  width: 0;
+
+  height: 0;
+
+  left: 50%;
+
+  top: 50%;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.25);
+
+  transform: translate(-50%, -50%);
+
+  transition: 0.6s;
+}
+
+.buy-btn:hover::before,
+.product-whatsapp:hover::before {
+  width: 280px;
+
+  height: 280px;
+}
+/* ===========================
+   Desktop
+=========================== */
+
+@media (max-width: 1200px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ===========================
+   Laptop
+=========================== */
+
+@media (max-width: 992px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .product-tabs {
+    gap: 12px;
+  }
+
+  .product-tab {
+    padding: 12px 18px;
+
+    font-size: 15px;
+  }
+}
+
+/* ===========================
+   Tablet
+=========================== */
+
+@media (max-width: 768px) {
+  .products {
+    padding: 70px 0;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+
+    gap: 24px;
+  }
+
+  .product-tabs {
+    flex-wrap: nowrap;
+
+    overflow-x: auto;
+
+    justify-content: flex-start;
+
+    scrollbar-width: none;
+
+    padding-bottom: 10px;
+  }
+
+  .product-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .product-tab {
+    white-space: nowrap;
+
+    flex-shrink: 0;
+  }
+
+  .product-image img {
+    height: 240px;
+  }
+}
+
+/* ===========================
+   Mobile
+=========================== */
+
+@media (max-width: 576px) {
+  .product-content {
+    padding: 18px;
+  }
+  .product-tabs {
+    overflow-x: auto;
+
+    flex-wrap: wrap;
+
+    justify-content: flex-start;
+
+    padding-bottom: 10px;
+
+    scrollbar-width: none;
+  }
+  .product-content h3 {
+    font-size: 20px;
+  }
+
+  .product-price .new-price {
+    font-size: 24px;
+  }
+
+  .product-actions {
+    flex-direction: column;
+  }
+
+  .buy-btn {
+    width: 100%;
+  }
+
+  .product-whatsapp {
+    width: 100%;
+
+    height: 52px;
+
+    border-radius: 12px;
+  }
+}
+
+/* ===========================
+   Small Mobile
+=========================== */
+
+@media (max-width: 400px) {
+  .product-image img {
+    height: 210px;
+  }
+  .product-tabs {
+    overflow-x: auto;
+
+    flex-wrap: wrap;
+
+    justify-content: flex-start;
+
+    padding-bottom: 10px;
+
+    scrollbar-width: none;
+  }
+  .product-tab {
+    padding: 10px 15px;
+
+    font-size: 13px;
+  }
+
+  .product-badge {
+    padding: 6px 10px;
+
+    font-size: 11px;
+  }
+}
+
+/* ===========================
+   Accessibility
+=========================== */
+
+.product-tab:focus-visible,
+.buy-btn:focus-visible,
+.product-whatsapp:focus-visible {
+  outline: 3px solid var(--primary);
+
+  outline-offset: 3px;
+}
+
+/* ===========================
+   Performance
+=========================== */
+
+.product-card {
+  will-change: transform;
+
+  contain: layout paint;
+
+  backface-visibility: hidden;
+}
+
+body.dark .product-tab {
+  background: transparent;
+}

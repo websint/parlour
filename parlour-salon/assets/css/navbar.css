@@ -1,0 +1,979 @@
+/* =====================================================
+   PRITI BEAUTY STUDIO
+   NAVBAR
+   Part 1/6
+=====================================================*/
+
+/* ===========================
+   Navbar
+=========================== */
+
+.navbar {
+  position: fixed;
+
+  top: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  z-index: 9999;
+
+  background: rgba(255, 255, 255, 0.88);
+
+  backdrop-filter: blur(18px);
+
+  -webkit-backdrop-filter: blur(18px);
+
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+
+  transition: 0.35s ease;
+}
+
+body.dark .navbar {
+  background: rgba(15, 23, 42, 0.92);
+
+  border-bottom: 1px solid #334155;
+}
+
+/* ===========================
+   Wrapper
+=========================== */
+
+.nav-wrapper {
+  height: 80px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+/* ===========================
+   Logo
+=========================== */
+
+.logo {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  flex-shrink: 0;
+}
+
+.logo img {
+  width: 58px;
+
+  height: 58px;
+
+  object-fit: contain;
+}
+
+.logo-text {
+  display: flex;
+
+  flex-direction: column;
+}
+
+.logo-text h2 {
+  font-size: 24px;
+
+  line-height: 1;
+
+  font-weight: 700;
+
+  color: var(--primary);
+}
+
+.logo-text span {
+  margin-top: 4px;
+
+  font-size: 13px;
+
+  color: var(--text-light);
+
+  letter-spacing: 1px;
+}
+
+body.dark .logo-text span {
+  color: #cbd5e1;
+}
+/* =====================================================
+   NAVBAR
+   Part 2/6
+=====================================================*/
+
+/* ===========================
+   Navigation
+=========================== */
+
+.nav-menu {
+  display: flex;
+
+  align-items: center;
+
+  gap: 28px;
+
+  list-style: none;
+
+  margin: 0;
+
+  padding: 0;
+}
+
+.nav-menu > li {
+  position: relative;
+}
+
+.nav-menu > li > a {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  padding: 8px 0;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  color: var(--text);
+
+  transition: 0.3s ease;
+}
+
+body.dark .nav-menu > li > a {
+  color: #f8fafc;
+}
+
+/* ===========================
+   Hover Underline
+=========================== */
+
+.nav-menu > li > a::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+
+  bottom: -5px;
+
+  width: 0;
+
+  height: 2px;
+
+  background: var(--primary);
+
+  border-radius: 10px;
+
+  transition: 0.3s ease;
+}
+
+.nav-menu > li > a:hover {
+  color: var(--primary);
+}
+
+.nav-menu > li > a:hover::after {
+  width: 100%;
+}
+
+/* ===========================
+   Active Link
+=========================== */
+
+.nav-menu > li > a.active {
+  color: var(--primary);
+}
+
+.nav-menu > li > a.active::after {
+  width: 100%;
+}
+
+/* ===========================
+   Dropdown
+=========================== */
+
+.dropdown {
+  position: relative;
+}
+
+/* ===========================
+   Mega Menu
+=========================== */
+
+.mega-menu {
+  position: absolute;
+
+  top: 120%;
+
+  left: 0;
+
+  width: 300px;
+
+  padding: 18px;
+
+  border-radius: 18px;
+
+  background: var(--bg-light);
+
+  border: 1px solid var(--border);
+
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
+
+  opacity: 0;
+
+  visibility: hidden;
+
+  transform: translateY(18px);
+
+  transition: 0.3s ease;
+}
+
+.dropdown:hover > .mega-menu {
+  opacity: 1;
+
+  visibility: visible;
+
+  transform: translateY(0);
+}
+
+/* ===========================
+   Mega Menu Links
+=========================== */
+
+.mega-menu a {
+  display: block;
+
+  padding: 12px 15px;
+
+  margin-bottom: 6px;
+
+  border-radius: 10px;
+
+  color: var(--text);
+
+  transition: 0.3s ease;
+}
+
+.mega-menu a:last-child {
+  margin-bottom: 0;
+}
+
+.mega-menu a:hover {
+  background: var(--primary);
+
+  color: #fff;
+
+  padding-left: 22px;
+}
+
+/* ===========================
+   Dark Mega Menu
+=========================== */
+
+body.dark .mega-menu {
+  background: #1e293b;
+
+  border-color: #334155;
+
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+body.dark .mega-menu a {
+  color: #f8fafc;
+}
+
+body.dark .mega-menu a:hover {
+  background: var(--primary);
+
+  color: #fff;
+}
+/* =====================================================
+   NAVBAR
+   Part 3/6
+=====================================================*/
+
+/* ===========================
+   Right Side
+=========================== */
+
+.nav-right {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+}
+
+/* ===========================
+   Common Button
+=========================== */
+
+.theme-btn,
+.instagram-btn,
+.whatsapp-btn {
+  width: 46px;
+
+  height: 46px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border: none;
+
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  transition: 0.35s ease;
+
+  font-size: 18px;
+
+  flex-shrink: 0;
+}
+
+/* ===========================
+   Theme Button
+=========================== */
+
+.theme-btn {
+  background: var(--bg-light);
+
+  color: var(--text);
+
+  border: 1px solid var(--border);
+
+  box-shadow: var(--shadow-sm);
+}
+
+.theme-btn:hover {
+  background: var(--primary);
+
+  color: #fff;
+
+  transform: translateY(-3px);
+}
+
+/* ===========================
+   Dark Mode Theme
+=========================== */
+
+body.dark .theme-btn {
+  background: #1e293b;
+
+  color: #facc15;
+
+  border: 1px solid #334155;
+}
+
+body.dark .theme-btn:hover {
+  background: var(--primary);
+
+  color: #fff;
+}
+
+body.dark .theme-btn i {
+  color: inherit;
+}
+
+/* ===========================
+   Instagram
+=========================== */
+
+.instagram-btn {
+  background: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7);
+
+  color: #fff;
+}
+
+.instagram-btn:hover {
+  transform: translateY(-4px) scale(1.05);
+}
+
+/* ===========================
+   WhatsApp
+=========================== */
+
+.whatsapp-btn {
+  background: #25d366;
+
+  color: #fff;
+}
+
+.whatsapp-btn:hover {
+  transform: translateY(-4px) scale(1.05);
+}
+
+/* ===========================
+   Icon Transition
+=========================== */
+
+.theme-btn i,
+.instagram-btn i,
+.whatsapp-btn i {
+  transition: 0.3s ease;
+}
+
+.theme-btn:hover i,
+.instagram-btn:hover i,
+.whatsapp-btn:hover i {
+  transform: scale(1.1);
+}
+/* =====================================================
+   NAVBAR
+   Part 4/6
+=====================================================*/
+
+/* ===========================
+   Hamburger
+=========================== */
+
+.menu-toggle {
+  width: 46px;
+
+  height: 46px;
+
+  display: none;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-direction: column;
+
+  gap: 6px;
+
+  cursor: pointer;
+
+  border-radius: 12px;
+
+  transition: 0.35s ease;
+}
+
+.menu-toggle span {
+  width: 26px;
+
+  height: 3px;
+
+  border-radius: 20px;
+
+  background: var(--text);
+
+  transition: 0.35s ease;
+}
+
+body.dark .menu-toggle span {
+  background: #fff;
+}
+
+/* ===========================
+   Hamburger Animation
+=========================== */
+
+.menu-toggle.active span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* ===========================
+   Body Lock
+=========================== */
+
+body.menu-open {
+  overflow: hidden;
+}
+
+/* ===========================
+   Mobile
+=========================== */
+
+@media (max-width: 992px) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  .instagram-btn,
+  .whatsapp-btn {
+    display: none;
+  }
+
+  .nav-wrapper {
+    height: 75px;
+  }
+
+  .nav-menu {
+    position: fixed;
+
+    top: 75px;
+
+    right: -110%;
+
+    width: 300px;
+
+    max-width: 85%;
+
+    max-height: calc(100vh - 90px);
+
+    padding: 22px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 8px;
+
+    background: #ffffff;
+
+    border-left: 1px solid #e5e7eb;
+
+    border-bottom-left-radius: 20px;
+
+    overflow-y: auto;
+
+    transition: 0.35s ease;
+
+    box-shadow: -15px 15px 40px rgba(0, 0, 0, 0.15);
+  }
+
+  .nav-menu.active {
+    right: 0;
+  }
+
+  body.dark .nav-menu {
+    background: #1e293b;
+
+    border-left: 1px solid #334155;
+  }
+
+  .nav-menu > li {
+    width: 100%;
+  }
+
+  .nav-menu > li > a {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border-radius: 10px;
+  }
+
+  .nav-menu > li > a::after {
+    display: none;
+  }
+
+  .nav-menu > li > a:hover {
+    background: var(--primary);
+
+    color: #fff;
+  }
+
+  body.dark .nav-menu > li > a {
+    color: #f8fafc;
+  }
+
+  /* Mobile Dropdown */
+
+  .mega-menu {
+    position: static;
+
+    width: 100%;
+
+    margin-top: 8px;
+
+    padding: 10px;
+
+    border-radius: 12px;
+
+    display: none;
+
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: none;
+
+    box-shadow: none;
+  }
+
+  .dropdown.active > .mega-menu {
+    display: block;
+  }
+
+  .mega-menu a {
+    padding: 12px;
+
+    margin-bottom: 4px;
+  }
+}
+/* =====================================================
+   NAVBAR
+   Part 5/6
+=====================================================*/
+
+/* ===========================
+   Navbar Scroll Effect
+=========================== */
+
+.navbar.scrolled {
+  background: rgba(255, 255, 255, 0.96);
+
+  backdrop-filter: blur(20px);
+
+  -webkit-backdrop-filter: blur(20px);
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+body.dark .navbar.scrolled {
+  background: rgba(15, 23, 42, 0.96);
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* ===========================
+   Smooth Transition
+=========================== */
+
+.navbar,
+.nav-menu,
+.nav-menu a,
+.theme-btn,
+.instagram-btn,
+.whatsapp-btn,
+.menu-toggle span,
+.mega-menu {
+  transition: all 0.35s ease;
+}
+
+/* ===========================
+   Tablet
+=========================== */
+
+@media (max-width: 768px) {
+  .nav-wrapper {
+    height: 72px;
+  }
+
+  .logo {
+    gap: 10px;
+  }
+
+  .logo img {
+    width: 50px;
+
+    height: 50px;
+  }
+
+  .logo-text h2 {
+    font-size: 20px;
+    color: #e91e63;
+  }
+
+  .logo-text span {
+    font-size: 11px;
+    color: #e91e63;
+  }
+  /* dark mode  */
+  body.dark .logo-text h2 {
+    font-size: 18px;
+    color: #e91e63;
+  }
+
+  body.dark .logo-text span {
+    font-size: 11px;
+    color: #e91e63;
+  }
+  /*  */
+
+  .theme-btn {
+    width: 42px;
+
+    height: 42px;
+
+    font-size: 16px;
+  }
+
+  .menu-toggle {
+    width: 42px;
+
+    height: 42px;
+  }
+
+  .nav-menu {
+    top: 72px;
+
+    width: 100%;
+
+    max-width: 100%;
+
+    max-height: calc(100vh - 72px);
+
+    border-radius: 0;
+
+    border-left: none;
+
+    padding: 20px;
+  }
+}
+
+/* ===========================
+   Small Mobile
+=========================== */
+
+@media (max-width: 480px) {
+  .nav-wrapper {
+    height: 68px;
+  }
+
+  .logo img {
+    width: 44px;
+
+    height: 44px;
+  }
+
+  .logo-text h2 {
+    font-size: 18px;
+    color: #e91e63;
+  }
+
+  .logo-text span {
+    font-size: 11px;
+    color: #e91e63;
+  }
+  /* dark mode  */
+  body.dark .logo-text h2 {
+    font-size: 18px;
+    color: #e91e63;
+  }
+
+  body.dark .logo-text span {
+    font-size: 11px;
+    color: #e91e63;
+  }
+  /*  */
+  .theme-btn {
+    width: 40px;
+
+    height: 40px;
+
+    font-size: 15px;
+  }
+
+  .menu-toggle {
+    width: 40px;
+
+    height: 40px;
+  }
+
+  .nav-menu {
+    top: 68px;
+
+    padding: 18px;
+
+    max-height: calc(100vh - 68px);
+  }
+
+  .nav-menu > li > a {
+    padding: 13px 14px;
+
+    font-size: 15px;
+  }
+}
+
+/* ===========================
+   Accessibility
+=========================== */
+
+.nav-menu a:focus,
+.theme-btn:focus,
+.menu-toggle:focus {
+  outline: none;
+
+  box-shadow: 0 0 0 3px rgba(214, 19, 156, 0.25);
+}
+
+/* ===========================
+   Better Click Area
+=========================== */
+
+.nav-menu a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.menu-toggle {
+  -webkit-tap-highlight-color: transparent;
+}
+/* =====================================================
+   NAVBAR
+   Part 6/6
+   Final
+=====================================================*/
+
+/* ===========================
+   Mobile Overlay
+=========================== */
+
+.nav-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  backdrop-filter: blur(3px);
+
+  -webkit-backdrop-filter: blur(3px);
+
+  opacity: 0;
+
+  visibility: hidden;
+
+  transition: 0.35s ease;
+
+  z-index: 9990;
+}
+
+.nav-overlay.active {
+  opacity: 1;
+
+  visibility: visible;
+}
+
+/* ===========================
+   Desktop Hover
+=========================== */
+
+@media (min-width: 993px) {
+  .dropdown > .mega-menu {
+    pointer-events: none;
+  }
+
+  .dropdown:hover > .mega-menu {
+    pointer-events: auto;
+  }
+
+  .nav-menu > li > a {
+    padding: 10px 0;
+  }
+}
+
+/* ===========================
+   Button Effects
+=========================== */
+
+.theme-btn:hover,
+.instagram-btn:hover,
+.whatsapp-btn:hover {
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+body.dark .theme-btn:hover,
+body.dark .instagram-btn:hover,
+body.dark .whatsapp-btn:hover {
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* ===========================
+   Smooth Animation
+=========================== */
+
+.nav-menu > li,
+.mega-menu a {
+  animation-duration: 0.35s;
+
+  animation-fill-mode: both;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+.nav-menu.active > li {
+  animation: fadeUp 0.35s ease;
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+.nav-menu::-webkit-scrollbar {
+  width: 6px;
+}
+
+.nav-menu::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.18);
+
+  border-radius: 20px;
+}
+
+body.dark .nav-menu::-webkit-scrollbar-thumb {
+  background: #475569;
+}
+
+/* ===========================
+   Reduce Motion
+=========================== */
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+
+    transition: none !important;
+
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ===========================
+   Selection
+=========================== */
+
+.nav-menu a::selection,
+.logo-text h2::selection {
+  background: var(--primary);
+
+  color: #fff;
+}
+
+/* ===========================
+   Performance
+=========================== */
+
+.navbar,
+.nav-menu,
+.mega-menu {
+  will-change: transform, opacity;
+}
+
+/* ===========================
+   End
+=========================== */

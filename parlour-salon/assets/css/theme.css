@@ -1,0 +1,195 @@
+/* =====================================================
+   PRITI BEAUTY STUDIO
+   THEME
+   File : theme.css
+===================================================== */
+
+/* ===========================
+   Smooth Transition
+=========================== */
+
+html {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+body,
+section,
+header,
+footer,
+article,
+.card,
+button,
+input,
+textarea,
+.navbar,
+.hero,
+.services,
+.products,
+.gallery,
+.instagram,
+.youtube,
+.testimonials,
+.contact,
+.footer {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* ===========================
+   Dark Theme Variables
+=========================== */
+
+body.dark {
+  --bg: #0f172a;
+
+  --bg-light: #111827;
+
+  --bg-dark: #020617;
+
+  --text: #f8fafc;
+
+  --text-light: #cbd5e1;
+
+  --text-gray: #94a3b8;
+
+  --white: #1e293b;
+
+  --border: #334155;
+}
+
+/* ===========================
+   Body
+=========================== */
+
+body.dark {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ===========================
+   Sections
+=========================== */
+
+body.dark section,
+body.dark header,
+body.dark footer {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ===========================
+   Cards
+=========================== */
+
+body.dark .service-card,
+body.dark .product-card,
+body.dark .gallery-item,
+body.dark .testimonial-card,
+body.dark .contact-card,
+body.dark .footer,
+body.dark .navbar {
+  background: var(--bg-light);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+/* ===========================
+   Headings
+=========================== */
+
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark h4,
+body.dark h5,
+body.dark h6 {
+  color: var(--text);
+}
+
+/* ===========================
+   Paragraph
+=========================== */
+
+body.dark p,
+body.dark span,
+body.dark li,
+body.dark a {
+  color: var(--text-light);
+}
+
+/* ===========================
+   Inputs
+=========================== */
+
+body.dark input,
+body.dark textarea,
+body.dark select {
+  background: var(--bg-light);
+
+  color: var(--text);
+
+  border: 1px solid var(--border);
+}
+
+body.dark input::placeholder,
+body.dark textarea::placeholder {
+  color: var(--text-gray);
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+body.dark button {
+  color: var(--text);
+}
+
+/* ===========================
+   Navbar
+=========================== */
+
+body.dark .navbar {
+  background: rgba(15, 23, 42, 0.95);
+
+  backdrop-filter: blur(20px);
+
+  border-bottom: 1px solid var(--border);
+}
+
+/* ===========================
+   Hero
+=========================== */
+
+body.dark .hero {
+  background: linear-gradient(135deg, #020617, #111827);
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+body.dark .footer {
+  background: #020617;
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+body.dark::-webkit-scrollbar {
+  width: 10px;
+}
+
+body.dark::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 999px;
+}
+
+body.dark::-webkit-scrollbar-track {
+  background: #0f172a;
+}

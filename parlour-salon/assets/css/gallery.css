@@ -1,0 +1,583 @@
+/* =====================================================
+   PRITI BEAUTY STUDIO
+   GALLERY
+   File : gallery.css
+===================================================== */
+
+/* ===========================
+   SECTION
+=========================== */
+
+.gallery {
+  position: relative;
+
+  overflow: hidden;
+
+  background: linear-gradient(180deg, #fff8ef 0%, #ffffff 100%);
+}
+
+/* ===========================
+   Gallery Tabs
+=========================== */
+
+.gallery-tabs {
+  display: flex;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 15px;
+
+  margin-bottom: 50px;
+}
+
+.gallery-tab {
+  padding: 14px 24px;
+
+  border-radius: 50px;
+
+  border: 2px solid #eee;
+
+  background: #ffffff;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  transition: 0.35s;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.gallery-tab:hover {
+  color: var(--primary);
+
+  border-color: var(--primary);
+
+  transform: translateY(-4px);
+}
+
+.gallery-tab.active {
+  background: var(--primary);
+
+  color: #fff;
+
+  border-color: var(--primary);
+}
+
+/* ===========================
+   Gallery Grid
+=========================== */
+
+.gallery-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 25px;
+}
+
+/* ===========================
+   Gallery Card
+=========================== */
+
+.gallery-item {
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  cursor: pointer;
+
+  box-shadow: var(--shadow-sm);
+
+  transition: 0.4s;
+}
+
+.gallery-item:hover {
+  transform: translateY(-10px);
+
+  box-shadow: var(--shadow-lg);
+}
+
+/* ===========================
+   Gallery Image
+=========================== */
+
+.gallery-item img {
+  width: 100%;
+
+  height: 320px;
+
+  object-fit: cover;
+
+  transition: 0.5s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.08);
+}
+
+/* ===========================
+   Overlay
+=========================== */
+
+.gallery-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 12px;
+
+  background: rgba(0, 0, 0, 0.55);
+
+  color: #fff;
+
+  opacity: 0;
+
+  transition: 0.35s;
+
+  text-align: center;
+
+  padding: 20px;
+}
+
+.gallery-item:hover .gallery-overlay {
+  opacity: 1;
+}
+
+.gallery-overlay i {
+  font-size: 34px;
+}
+
+.gallery-overlay h4 {
+  font-size: 22px;
+
+  font-weight: 600;
+}
+/* ===========================
+   Gallery Modal
+=========================== */
+
+.gallery-modal {
+  position: fixed;
+
+  inset: 0;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: rgba(0, 0, 0, 0.88);
+
+  opacity: 0;
+
+  visibility: hidden;
+
+  transition: 0.35s;
+
+  z-index: 9999;
+
+  padding: 30px;
+}
+
+.gallery-modal.show {
+  opacity: 1;
+
+  visibility: visible;
+}
+
+/* ===========================
+   Preview Image
+=========================== */
+
+.gallery-modal img {
+  max-width: 90%;
+
+  max-height: 90vh;
+
+  border-radius: 18px;
+
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+
+  animation: zoomImage 0.35s ease;
+}
+
+@keyframes zoomImage {
+  from {
+    opacity: 0;
+
+    transform: scale(0.8);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: scale(1);
+  }
+}
+
+/* ===========================
+   Close Button
+=========================== */
+
+.gallery-close {
+  position: absolute;
+
+  top: 25px;
+
+  right: 30px;
+
+  width: 55px;
+
+  height: 55px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: #fff;
+
+  color: #111;
+
+  font-size: 34px;
+
+  cursor: pointer;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  transition: 0.35s;
+}
+
+.gallery-close:hover {
+  transform: rotate(90deg);
+
+  background: var(--primary);
+
+  color: #fff;
+}
+
+/* ===========================
+   Empty State
+=========================== */
+
+.empty-gallery {
+  grid-column: 1/-1;
+
+  text-align: center;
+
+  padding: 80px 30px;
+
+  background: #fff;
+
+  border-radius: 20px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.empty-gallery h2 {
+  color: var(--text-light);
+}
+
+/* ===========================
+   Premium Glow
+=========================== */
+
+.gallery-item::before {
+  content: "";
+
+  position: absolute;
+
+  inset: -2px;
+
+  border-radius: 22px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(233, 30, 99, 0.25),
+    rgba(255, 193, 7, 0.18),
+    rgba(255, 255, 255, 0)
+  );
+
+  opacity: 0;
+
+  transition: 0.45s;
+
+  z-index: -1;
+}
+
+.gallery-item:hover::before {
+  opacity: 1;
+}
+
+/* ===========================
+   Fade Animation
+=========================== */
+
+.gallery-item {
+  animation: galleryFade 0.8s ease;
+}
+
+@keyframes galleryFade {
+  from {
+    opacity: 0;
+
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+/* ===========================
+   Icon Animation
+=========================== */
+
+.gallery-overlay i {
+  transition: 0.35s;
+}
+
+.gallery-item:hover .gallery-overlay i {
+  transform: scale(1.2);
+}
+
+/* ===========================
+   Overlay Text
+=========================== */
+
+.gallery-overlay h4 {
+  transform: translateY(20px);
+
+  opacity: 0;
+
+  transition: 0.35s;
+}
+
+.gallery-item:hover .gallery-overlay h4 {
+  transform: translateY(0);
+
+  opacity: 1;
+}
+/* ===========================
+   Desktop
+=========================== */
+
+@media (max-width: 1200px) {
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ===========================
+   Laptop
+=========================== */
+
+@media (max-width: 992px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-tabs {
+    gap: 12px;
+  }
+
+  .gallery-tab {
+    padding: 12px 18px;
+
+    font-size: 15px;
+  }
+}
+
+/* ===========================
+   Tablet
+=========================== */
+
+@media (max-width: 768px) {
+  .gallery {
+    padding: 70px 0;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+
+    gap: 22px;
+  }
+
+  .gallery-tabs {
+    flex-wrap: nowrap;
+
+    overflow-x: auto;
+
+    justify-content: flex-start;
+
+    padding-bottom: 10px;
+
+    scrollbar-width: none;
+  }
+
+  .gallery-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .gallery-tab {
+    white-space: nowrap;
+
+    flex-shrink: 0;
+  }
+
+  .gallery-item img {
+    height: 260px;
+  }
+
+  .gallery-modal {
+    padding: 20px;
+  }
+}
+
+/* ===========================
+   Mobile
+=========================== */
+
+@media (max-width: 576px) {
+  .gallery-item img {
+    height: 230px;
+  }
+  .gallery-tabs {
+    overflow-x: auto;
+
+    flex-wrap: wrap;
+
+    justify-content: flex-start;
+
+    padding-bottom: 10px;
+
+    scrollbar-width: none;
+  }
+  .gallery-overlay h4 {
+    font-size: 18px;
+  }
+
+  .gallery-overlay i {
+    font-size: 28px;
+  }
+
+  .gallery-close {
+    width: 48px;
+
+    height: 48px;
+
+    top: 15px;
+
+    right: 15px;
+
+    font-size: 28px;
+  }
+}
+
+/* ===========================
+   Small Mobile
+=========================== */
+
+@media (max-width: 400px) {
+  .gallery-tab {
+    padding: 10px 14px;
+
+    font-size: 13px;
+  }
+  .gallery-tabs {
+    overflow-x: auto;
+
+    flex-wrap: wrap;
+
+    justify-content: flex-start;
+
+    padding-bottom: 10px;
+
+    scrollbar-width: none;
+  }
+  .gallery-item img {
+    height: 210px;
+  }
+
+  .gallery-overlay {
+    padding: 15px;
+  }
+}
+
+/* ===========================
+   Accessibility
+=========================== */
+
+.gallery-tab:focus-visible,
+.gallery-close:focus-visible {
+  outline: 3px solid var(--primary);
+
+  outline-offset: 4px;
+}
+
+/* ===========================
+   Performance
+=========================== */
+
+.gallery-item {
+  will-change: transform;
+
+  contain: layout paint;
+
+  backface-visibility: hidden;
+}
+
+.gallery-item img {
+  image-rendering: auto;
+}
+
+/* ==========================================
+   Gallery Dark Mode
+========================================== */
+
+body.dark .gallery-tabs {
+  background: transparent;
+}
+
+body.dark .gallery-tab {
+  background: #1e293b;
+
+  color: #f8fafc;
+
+  border: 1px solid #334155;
+}
+
+body.dark .gallery-tab:hover {
+  background: #d6139c;
+
+  color: #fff;
+
+  border-color: #d6139c;
+}
+
+body.dark .gallery-tab.active {
+  background: #d6139c;
+
+  color: #fff;
+
+  border-color: #d6139c;
+}

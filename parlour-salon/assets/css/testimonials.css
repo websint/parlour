@@ -1,0 +1,436 @@
+/* =====================================================
+   PRITI BEAUTY STUDIO
+   TESTIMONIALS
+   File : testimonials.css
+===================================================== */
+
+/* ===========================
+   SECTION
+=========================== */
+
+.testimonials {
+  position: relative;
+
+  overflow: hidden;
+
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+}
+.testimonial-card {
+  position: relative;
+
+  min-width: 100%;
+
+  flex: 0 0 100%;
+
+  overflow: hidden;
+}
+
+/* ===========================
+   Slider
+=========================== */
+
+.testimonial-slider {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+}
+
+/* ===========================
+   Track
+=========================== */
+
+.testimonial-track {
+  display: flex;
+
+  /* overflow: hidden; */
+
+  width: 100%;
+
+  transition: transform 0.6s ease;
+}
+.testimonial-wrapper {
+  overflow: hidden;
+  width: 100%;
+}
+
+.testimonial-track {
+  display: flex;
+  width: 100%;
+  transition: transform 0.6s ease;
+}
+/* ===========================
+   Card
+=========================== */
+
+.testimonial-card {
+  min-width: 100%;
+
+  flex: 0 0 100%;
+
+  background: #ffffff;
+
+  border-radius: 24px;
+
+  padding: 40px;
+
+  text-align: center;
+
+  box-shadow: var(--shadow-md);
+
+  transition: 0.35s;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: var(--shadow-lg);
+}
+
+/* ===========================
+   Client Image
+=========================== */
+
+.testimonial-image {
+  width: 110px;
+
+  height: 110px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  border: 5px solid var(--primary);
+
+  margin: 0 auto 20px;
+
+  display: block;
+}
+
+/* ===========================
+   Name
+=========================== */
+
+.testimonial-card h3 {
+  margin: 12px 0 8px;
+
+  font-size: 24px;
+
+  color: var(--text);
+}
+
+/* ===========================
+   Service
+=========================== */
+
+.testimonial-service {
+  display: inline-block;
+
+  margin-bottom: 20px;
+
+  color: var(--primary);
+
+  font-weight: 600;
+}
+/* ===========================
+   Star Rating
+=========================== */
+
+.testimonial-stars {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 6px;
+
+  margin-bottom: 18px;
+}
+
+.testimonial-stars i {
+  color: #fbbf24;
+
+  font-size: 20px;
+}
+
+/* ===========================
+   Review Text
+=========================== */
+
+.testimonial-card p {
+  font-size: 17px;
+
+  line-height: 1.8;
+
+  color: var(--text-light);
+
+  max-width: 700px;
+
+  margin: 0 auto;
+}
+
+/* ===========================
+   Navigation Buttons
+=========================== */
+
+.testimonial-arrow {
+  width: 56px;
+
+  height: 56px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: var(--primary);
+
+  color: #ffffff;
+
+  font-size: 18px;
+
+  transition: 0.35s;
+
+  flex-shrink: 0;
+}
+
+.testimonial-arrow:hover {
+  transform: scale(1.08);
+
+  background: var(--primary-dark);
+}
+
+/* ===========================
+   Dots
+=========================== */
+
+.testimonial-dots {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-top: 35px;
+}
+
+.testimonial-dot {
+  width: 14px;
+
+  height: 14px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: #cbd5e1;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+}
+
+.testimonial-dot.active {
+  width: 40px;
+
+  border-radius: 999px;
+
+  background: var(--primary);
+}
+
+/* ===========================
+   Premium Glow
+=========================== */
+
+.testimonial-card::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: 24px;
+
+  pointer-events: none;
+
+  opacity: 0;
+
+  transition: 0.35s;
+
+  background: linear-gradient(
+    135deg,
+    rgba(37, 99, 235, 0.08),
+    rgba(96, 165, 250, 0.04)
+  );
+}
+
+.testimonial-card:hover::before {
+  opacity: 1;
+}
+
+/* ===========================
+   Animation
+=========================== */
+
+.testimonial-card {
+  position: relative;
+
+  animation: testimonialFade 0.7s ease both;
+}
+
+@keyframes testimonialFade {
+  from {
+    opacity: 0;
+
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+/* ===========================
+   Desktop
+=========================== */
+
+@media (max-width: 1200px) {
+  .testimonial-card {
+    padding: 35px;
+  }
+}
+
+/* ===========================
+   Tablet
+=========================== */
+
+@media (max-width: 992px) {
+  .testimonial-slider {
+    gap: 15px;
+  }
+
+  .testimonial-arrow {
+    width: 50px;
+
+    height: 50px;
+  }
+}
+
+/* ===========================
+   Mobile
+=========================== */
+
+@media (max-width: 768px) {
+  .testimonials {
+    padding: 70px 0;
+  }
+
+  .testimonial-card {
+    padding: 30px 22px;
+  }
+
+  .testimonial-image {
+    width: 90px;
+
+    height: 90px;
+  }
+
+  .testimonial-card h3 {
+    font-size: 22px;
+  }
+
+  .testimonial-card p {
+    font-size: 16px;
+  }
+
+  .testimonial-arrow {
+    width: 46px;
+
+    height: 46px;
+
+    font-size: 16px;
+  }
+}
+
+/* ===========================
+   Small Mobile
+=========================== */
+
+@media (max-width: 480px) {
+  .testimonial-slider {
+    gap: 10px;
+  }
+
+  .testimonial-card {
+    padding: 24px 18px;
+  }
+
+  .testimonial-image {
+    width: 80px;
+
+    height: 80px;
+  }
+
+  .testimonial-card h3 {
+    font-size: 20px;
+  }
+
+  .testimonial-service {
+    font-size: 14px;
+  }
+
+  .testimonial-stars i {
+    font-size: 18px;
+  }
+
+  .testimonial-card p {
+    font-size: 15px;
+
+    line-height: 1.7;
+  }
+
+  .testimonial-arrow {
+    width: 42px;
+
+    height: 42px;
+
+    font-size: 14px;
+  }
+}
+
+/* ===========================
+   Accessibility
+=========================== */
+
+.testimonial-arrow:focus-visible,
+.testimonial-dot:focus-visible {
+  outline: 3px solid var(--primary);
+
+  outline-offset: 4px;
+}
+
+/* ===========================
+   Performance
+=========================== */
+
+.testimonial-card {
+  will-change: transform;
+
+  contain: layout paint;
+
+  backface-visibility: hidden;
+}
+
+.testimonial-track {
+  will-change: transform;
+}
