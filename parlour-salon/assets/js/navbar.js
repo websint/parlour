@@ -1,5 +1,5 @@
 /* =====================================================
-   PRITI BEAUTY STUDIO
+   preeti BEAUTY parlour
    NAVBAR
    File : assets/js/navbar.js
 ===================================================== */

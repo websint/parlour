@@ -1,5 +1,5 @@
 /* =====================================================
-   PRITI BEAUTY STUDIO
+   preeti BEAUTY parlour
    HERO SECTION
    File : hero.css
 ===================================================== */
@@ -713,9 +713,8 @@
 @media (max-width: 768px) {
   .hero {
     padding-top: 20px;
-   
   }
-  
+
   .hero-content h1 {
     /* color: var(--primary); */
     font-size: 42px;
@@ -739,7 +738,7 @@
   }
 
   .hero-stats {
-    display:none;
+    display: none;
     grid-template-rows: 1fr;
 
     gap: 18px;
@@ -748,7 +747,6 @@
   .hero-image img {
     max-width: 330px;
     /* display:none; */
-
   }
 
   .floating-card {

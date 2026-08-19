@@ -1,5 +1,5 @@
 /* =====================================================
-   PRITI BEAUTY STUDIO
+   preeti BEAUTY parlour
    CONTACT
    File : contact.js
 ===================================================== */
@@ -11,13 +11,13 @@
 ========================================== */
 
 const contactData = {
-  salonName: "Priti Beauty Studio",
+  salonName: "preeti Beauty parlour",
 
-  phone: "+91 7482036507",
+  phone: "+91 829206601",
 
-  whatsapp: "917482036507",
+  whatsapp: "91829206601",
 
-  email: "info@pritibeautystudio.com",
+  // email: "info@preetibeautyparlour.com",
 
   address: "Pipra, Mustafabad siwan, bihar, 841434",
 
@@ -25,9 +25,9 @@ const contactData = {
 
   workingHours: "10:00 AM - 8:00 PM",
 
-  instagram: "https://instagram.com/pritibeautystudio",
+  instagram: "https://instagram.com/preetibeautyparlour",
 
-  youtube: "https://youtube.com/@PritiBeautyStudio",
+  youtube: "https://youtube.com/@preetiBeautyparlour",
 };
 
 /* ==========================================
@@ -53,16 +53,6 @@ const contactInfoItems = [
     value: "+91 " + contactData.whatsapp,
 
     link: `https://wa.me/${contactData.whatsapp}`,
-  },
-
-  {
-    icon: "fa-solid fa-envelope",
-
-    title: "Email",
-
-    value: contactData.email,
-
-    link: `mailto:${contactData.email}`,
   },
 
   {
@@ -153,7 +143,7 @@ function handleContactForm() {
 
     const phone = document.getElementById("phone").value.trim();
 
-    const email = document.getElementById("email").value.trim();
+    // const email = document.getElementById("email").value.trim();
 
     const service = document.getElementById("service").value;
 
@@ -165,7 +155,6 @@ My Name : ${name}
 
 Phone : ${phone}
 
-Email : ${email}
 
 Service : ${service}
 
@@ -190,3 +179,6 @@ function initContact() {
 
   handleContactForm();
 }
+document.addEventListener("DOMContentLoaded", () => {
+  initContact();
+});

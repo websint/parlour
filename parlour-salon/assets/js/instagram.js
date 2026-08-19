@@ -1,5 +1,5 @@
 /* =====================================================
-   PRITI BEAUTY STUDIO
+   preeti BEAUTY parlour
    INSTAGRAM
    File : instagram.js
 ===================================================== */
@@ -11,13 +11,13 @@
 ========================================== */
 
 const instagramProfile = {
-  username: "@pritibeautystudio",
+  username: "@preetibeautyparlour",
 
-  profileName: "Priti Beauty Studio",
+  profileName: "preeti Beauty parlour",
 
-  profileUrl: "https://www.instagram.com/pritibeautystudio/",
+  profileUrl: "https://www.instagram.com/preetibeautyparlour/",
 
-  viewMoreUrl: "https://www.instagram.com/pritibeautystudio/reels/",
+  viewMoreUrl: "https://www.instagram.com/preetibeautyparlour/reels/",
 };
 
 /* ==========================================
@@ -28,11 +28,11 @@ const instagramReels = [
   {
     id: 1,
 
-    title: "Bridal Makeup Transformation",
+    title: "Product Showcase",
 
     thumbnail: "assets/images/instagram/reel-1.webp",
 
-    url: "https://www.instagram.com/reel/REEL_ID_1/",
+    url: "https://www.instagram.com/reel/Db-fuBvujqt/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
   },
 
   {
@@ -69,9 +69,8 @@ const instagramReels = [
    CREATE REEL CARD
 ===================================================== */
 
-function createInstagramCard(reel){
-
-    return `
+function createInstagramCard(reel) {
+  return `
 
     <article class="instagram-card">
 
@@ -118,77 +117,48 @@ function createInstagramCard(reel){
     </article>
 
     `;
-
 }
 
 /* =====================================================
    RENDER REELS
 ===================================================== */
 
-function renderInstagram(){
+function renderInstagram() {
+  const container = document.getElementById("instagramContainer");
 
-    const container=document.getElementById(
+  if (!container) return;
 
-        "instagramContainer"
+  container.innerHTML = instagramReels
 
-    );
+    .map(createInstagramCard)
 
-    if(!container) return;
-
-    container.innerHTML=
-
-        instagramReels
-
-        .map(createInstagramCard)
-
-        .join("");
-
+    .join("");
 }
 
 /* =====================================================
    UPDATE PROFILE LINKS
 ===================================================== */
 
-function updateInstagramProfile(){
+function updateInstagramProfile() {
+  const profile = document.getElementById("instagramProfile");
 
-    const profile=document.getElementById(
+  const viewMore = document.getElementById("viewMoreInstagram");
 
-        "instagramProfile"
+  if (profile) {
+    profile.href = instagramProfile.profileUrl;
+  }
 
-    );
-
-    const viewMore=document.getElementById(
-
-        "viewMoreInstagram"
-
-    );
-
-    if(profile){
-
-        profile.href=
-
-        instagramProfile.profileUrl;
-
-    }
-
-    if(viewMore){
-
-        viewMore.href=
-
-        instagramProfile.viewMoreUrl;
-
-    }
-
+  if (viewMore) {
+    viewMore.href = instagramProfile.viewMoreUrl;
+  }
 }
 
 /* =====================================================
    INIT
 ===================================================== */
 
-function initInstagram(){
+function initInstagram() {
+  renderInstagram();
 
-    renderInstagram();
-
-    updateInstagramProfile();
-
+  updateInstagramProfile();
 }

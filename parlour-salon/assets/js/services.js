@@ -1,5 +1,5 @@
 /* =====================================================
-   PRITI BEAUTY STUDIO
+   preeti BEAUTY parlour
    SERVICES
    File : services.js
 ===================================================== */
@@ -503,7 +503,7 @@ function bookService(service) {
 ===================================================== */
 
 function whatsappBooking(service) {
-  const phone = "917482036507";
+  const phone = "91829206601";
 
   const message = `Hello,
 

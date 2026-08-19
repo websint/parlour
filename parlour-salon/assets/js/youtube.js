@@ -1,5 +1,5 @@
 /* =====================================================
-   PRITI BEAUTY STUDIO
+   preeti BEAUTY parlour
    YOUTUBE
    File : youtube.js
 ===================================================== */
@@ -11,13 +11,14 @@
 ========================================== */
 
 const youtubeChannel = {
-  channelName: "Priti Beauty Studio",
+  channelName: "preeti Beauty parlour",
 
-  channelUrl: "https://www.youtube.com/@PritiBeautyStudio",
+  channelUrl: "https://www.youtube.com/@preetiBeautyparlour",
 
-  subscribeUrl: "https://www.youtube.com/@PritiBeautyStudio?sub_confirmation=1",
+  subscribeUrl:
+    "https://www.youtube.com/@preetiBeautyparlour?sub_confirmation=1",
 
-  shortsUrl: "https://www.youtube.com/@PritiBeautyStudio/shorts",
+  shortsUrl: "https://www.youtube.com/@preetiBeautyparlour/shorts",
 };
 
 /* ==========================================

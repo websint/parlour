@@ -1,5 +1,5 @@
 /* =====================================================
-   PRITI BEAUTY STUDIO
+   preeti BEAUTY parlour
    FLOATING BUTTONS
    File : floating.js
 ===================================================== */
@@ -11,110 +11,75 @@
 ========================================== */
 
 const floatingData = {
+  whatsapp: "919876543210",
 
-    whatsapp: "919876543210",
+  phone: "+91 9876543210",
 
-    phone: "+91 9876543210",
+  instagram: "https://instagram.com/preetibeautyparlour",
 
-    instagram: "https://instagram.com/pritibeautystudio",
-
-    whatsappMessage:
-        "Hello! I would like to book an appointment at Priti Beauty Studio."
-
+  whatsappMessage:
+    "Hello! I would like to book an appointment at preeti Beauty parlour.",
 };
 
 /* ==========================================
    SET BUTTON LINKS
 ========================================== */
 
-function setupFloatingLinks(){
+function setupFloatingLinks() {
+  const whatsappBtn = document.getElementById("floatingWhatsapp");
 
-    const whatsappBtn =
-        document.getElementById("floatingWhatsapp");
+  const callBtn = document.getElementById("floatingCall");
 
-    const callBtn =
-        document.getElementById("floatingCall");
+  const instagramBtn = document.getElementById("floatingInstagram");
 
-    const instagramBtn =
-        document.getElementById("floatingInstagram");
+  if (whatsappBtn) {
+    whatsappBtn.href = `https://wa.me/${floatingData.whatsapp}?text=${encodeURIComponent(floatingData.whatsappMessage)}`;
+  }
 
-    if(whatsappBtn){
+  if (callBtn) {
+    callBtn.href = `tel:${floatingData.phone}`;
+  }
 
-        whatsappBtn.href =
-            `https://wa.me/${floatingData.whatsapp}?text=${encodeURIComponent(floatingData.whatsappMessage)}`;
-
-    }
-
-    if(callBtn){
-
-        callBtn.href =
-            `tel:${floatingData.phone}`;
-
-    }
-
-    if(instagramBtn){
-
-        instagramBtn.href =
-            floatingData.instagram;
-
-    }
-
+  if (instagramBtn) {
+    instagramBtn.href = floatingData.instagram;
+  }
 }
 /* =====================================================
    SCROLL TO TOP
 ===================================================== */
 
-function initScrollTop(){
+function initScrollTop() {
+  const scrollBtn = document.getElementById("scrollTopBtn");
 
-    const scrollBtn =
-        document.getElementById("scrollTopBtn");
+  if (!scrollBtn) return;
 
-    if(!scrollBtn) return;
-
-    function toggleButton(){
-
-        if(window.scrollY > 300){
-
-            scrollBtn.classList.add("show");
-
-        }else{
-
-            scrollBtn.classList.remove("show");
-
-        }
-
+  function toggleButton() {
+    if (window.scrollY > 300) {
+      scrollBtn.classList.add("show");
+    } else {
+      scrollBtn.classList.remove("show");
     }
+  }
 
-    window.addEventListener(
-        "scroll",
-        toggleButton,
-        { passive:true }
-    );
+  window.addEventListener("scroll", toggleButton, { passive: true });
 
-    toggleButton();
+  toggleButton();
 
-    scrollBtn.addEventListener("click",()=>{
+  scrollBtn.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
 
-        window.scrollTo({
-
-            top:0,
-
-            behavior:"smooth"
-
-        });
-
+      behavior: "smooth",
     });
-
+  });
 }
 
 /* =====================================================
    INIT FLOATING
 ===================================================== */
 
-function initFloating(){
+function initFloating() {
+  setupFloatingLinks();
 
-    setupFloatingLinks();
-
-    initScrollTop();
-
+  initScrollTop();
 }

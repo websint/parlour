@@ -1,5 +1,5 @@
 /* =====================================================
-   PRITI BEAUTY STUDIO
+   preeti BEAUTY parlour
    GALLERY
    File : gallery.js
 ===================================================== */
@@ -202,7 +202,7 @@ const gallery = [
   {
     id: 24,
     category: "all",
-    title: "Beauty Studio Interior",
+    title: "Beauty parlour Interior",
     image: "assets/images/gallery/salon-2.webp",
   },
 ];
